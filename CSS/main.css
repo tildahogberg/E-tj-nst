@@ -1,0 +1,529 @@
+* {
+  /* box-sizing: border-box; */
+  font-family: monospace;
+}
+
+body {
+  text-align: center; 
+  background-color: #e7e4d9;
+  }
+
+  .header {
+    width: 100%;
+    height: 100%;
+    color: rgba(118, 146, 217, 1);
+    font-size: 25px;
+  }
+
+  .header > * {
+    text-align: center;
+    border-radius: 3px;
+  }
+
+
+
+   ul {
+    list-style-type: none;
+    margin: 1%;
+    padding: 0;
+} 
+
+/* .header-button {
+  border: none;
+  outline: none;
+  color: rgba(118, 146, 217, 1);
+  font-size: 25px;
+  width: 100%;
+  height: 100%;
+  
+} */
+
+/* li {
+    display: inline-block;
+    background-color: rgb(182, 241, 183);
+} */
+
+/* Stilen top navigation bar */
+/* .topnav {
+    background-color: rgb(182, 241, 183);
+    margin-top: 5px;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Stilen för navigation länkar */
+/* .topnav >* {
+    background-color: rgb(182, 241, 183);
+    margin-right: 10px;
+}
+ */
+/* .topnav button {
+  background-color: rgb(182, 241, 183);
+  padding: 0%;
+  border: none;
+  margin-left: 100px;
+} */
+ 
+c{
+  font-weight: bold;
+  margin-left: 3px;
+  background-color: rgb(182, 241, 183);
+}
+
+/* a{
+  background-color: rgb(182, 241, 183);
+} */
+
+/* Style for the navigation buttons */
+/* .topnav button:hover {
+  background-color: rgb(164, 229, 165);
+} */
+  
+
+  .introduktion {
+    text-align: center;
+    color: rgba(118, 146, 217, 1);
+    font-size: 18px;
+  }
+
+  .center-flex {
+   /*  min-height: 50vh;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: rgba(174, 126, 214, 1); */
+  }
+  .center-flex > * {
+   /*  width: 40vw;
+    border-radius: 5px;
+    background-color:  #dad7cb;
+    padding: 10px;
+    border: 1px solid #969694;
+    box-shadow: 5px 5px 5px  #969694; */
+  }
+
+  .knapp {
+      display: flex;
+      justify-content: center;
+      margin: auto;
+      margin-bottom: 110px;
+  }
+
+  s {
+    flex-direction: column-reverse;
+  } 
+
+  form {
+  /* min-width: 210px; */
+  border: none;
+  margin-top: 10px;
+}
+
+  input {
+   /*  width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; */
+  }
+  input[type="submit"] {
+ /*    width: 20vw;
+    background-color: rgba(182, 145, 213, 1);
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer; */
+  }
+  input[type="submit"]:hover {
+    background-color:  rgba(169, 117, 212, 1);
+  }
+
+  .recipe {
+    background-color: #e7e4d9;
+    margin-left: 5%;
+    margin-bottom: 8%;
+  }
+
+  #sökfält {
+    display: grid;
+    /* justify-content: space-between; */
+    grid-template-columns: 600px 400px;
+    margin-top: 10px;
+    place-content: center;
+    
+}
+
+.labels {
+    display: flex;
+    flex-direction: column;
+    box-align: left;
+}
+
+
+.labels input[type="submit"] {
+  width: 150px;
+    background-color: rgba(182, 145, 213, 1);
+    color: #e7e4d9;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    align-self: center;
+}
+
+.labels input[type="submit"]:hover {
+  background-color:  rgba(169, 117, 212, 1);
+}
+
+.footer {
+  background-color: rgb(182, 241, 183);
+  margin-top: 5px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.footer >* {
+  background-color: rgb(182, 241, 183);
+  margin-right: 10px;
+}
+
+.footer button {
+  background-color: rgb(182, 241, 183);
+  padding: 0%;
+  border: none;
+  margin-left: 100px;
+}
+
+.minsida {
+  margin-top: 5%;
+}
+
+#postform {
+  margin-top: 8%;
+  margin-left: 35%;
+}
+
+li{
+  list-style: none;
+}
+
+#mainheader{
+  color: rgba(118, 146, 217, 1);
+font-size: 40px;
+text-decoration: none;
+
+}
+
+#adminbutton{
+  background-color: rgb(182, 241, 183);
+  text-decoration: none;
+}
+
+.topnav{
+  background-color:rgb(182, 241, 183) ;
+  width: 100%;
+  height: 85px;
+  text-align: left;
+  
+}
+
+.listofnav{
+  display: grid;
+  grid-template-columns: 300px 300px 300px 1fr;
+  font-weight: bold;
+}
+
+nav li {
+  display: inline-block;
+  /* margin-left: 70px; */
+  padding-top: 10px;
+  position: relative;
+}
+
+#logedin{
+  display: grid;
+  /* text-decoration: underline; */
+}
+#profile-form{
+  display: flex;
+  justify-content: right;
+  column-gap: 1rem;
+  padding-right: 1rem;
+  
+}
+
+#submitpostarec{
+  width: 20vw;
+  background-color: rgba(182, 145, 213, 1);
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+#submitpostarec:hover{
+  background-color:  rgba(169, 117, 212, 1);
+
+}
+
+#logoutsubmit{
+  width: 10vw;
+  text-align: center;
+  background-color: rgba(182, 145, 213, 1);
+  color: white;
+  padding: 10px 15px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+
+}
+
+a{
+  color:rgba(182, 145, 213, 1) ;
+  text-decoration: none;
+}
+
+a:hover{
+  color: rgba(169, 117, 212, 1);
+}
+
+#myrecipies{
+  background-color: rgb(182, 241, 183);
+
+}
+#postrecipies{
+  background-color: rgb(182, 241, 183);
+
+}
+#mypage{
+  background-color: rgb(182, 241, 183);
+
+}
+#logedin{
+  background-color: rgb(182, 241, 183);
+
+}
+#profile-form{
+  background-color: rgb(182, 241, 183);
+
+}
+#logedinuser{
+  background-color: rgb(182, 241, 183);
+
+}
+#menu{
+  background-color: rgb(182, 241, 183);
+  font-size: 30px;
+}
+
+.center-flex{
+  display: grid;
+  grid-template-columns: 600px 400px;
+}
+.image-container2{
+  justify-content: center;
+  align-items: center;
+  
+}
+#filter{
+  width: 200px;
+}
+
+.mainpage{
+  display: grid;
+  grid-template-rows: 100px 1fr;
+}
+
+.flex{
+  display: grid;
+}
+
+ul#feed{
+  align-items: center;
+  text-align: center;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  place-items: center;    
+
+  padding-left: 0;
+  margin-right: 100px;
+  margin-left: 100px;
+}
+
+@media screen and (max-width: 1170px) {
+  ul#feed{
+      grid-template-columns: 1fr;
+  }
+}
+
+.recipe{
+  position: relative;
+  display: grid;
+  grid-template-rows: 75% 3rem 4rem 2rem;
+  text-align: center;
+  list-style-type: none;
+  background-color: rgb(250, 247, 252);
+  border-radius: 20px;
+  border-width: 5px;
+  border-style: none;
+  margin: 10px;
+  padding: 20px;
+  box-shadow: inset 0 -3em 3em rgba(0, 0, 0, 0.1), 0 0 0 2px rgb(255, 255, 255),
+    0.3em 0.3em 1em rgba(0, 0, 0, 0.3);
+  height: 400px;
+  width: 500px;
+  transition: max-height 0.3s ease;
+}
+.drink{
+  position: relative;
+  display: grid;
+  grid-template-rows: 80% 2rem;
+  text-align: center;
+  list-style-type: none;
+  background-color: rgb(250, 247, 252);
+  border-radius: 20px;
+  border-width: 5px;
+  border-style: none;
+  margin: 10px;
+  padding: 20px;
+  box-shadow: inset 0 -3em 3em rgba(0, 0, 0, 0.1), 0 0 0 2px rgb(255, 255, 255),
+    0.3em 0.3em 1em rgba(0, 0, 0, 0.3);
+  height: 200px;
+  width: 300px;
+  transition: max-height 0.3s ease;
+}
+#drinkimg{
+  border-radius: 20px;
+  max-width: 100%;
+  max-height: 100%;
+  /* margin-top: 3%; */
+  object-fit: cover;
+}
+
+#filter{
+  width: 400px;
+  height: 200px;
+  border-radius: 5px;
+  border-color:rgba(182, 145, 213, 1) ;
+  background-color:  #dad7cb;
+  padding: 10px;
+  border: 1px solid #969694;
+  box-shadow: 5px 5px 5px  #969694; 
+  
+}
+
+.recipe-content{
+  padding:0;
+  margin:0;
+  opacity: 0;
+  color: black;
+}
+.recipe-header{
+  padding: 0;
+  margin: 0;
+}
+
+.buttons{
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  margin-right: 35px;
+  margin-left: 35px;
+  
+}
+.read-more,
+.read-less{
+  position: absolute;
+  height: 2rem;
+  width: 100px;
+  left: calc(50% - 50px);
+  top: calc(50% - 1rem);
+  border-radius: 5px;
+  border-style: none;
+  color: darkred;
+  background-color: rgb(238, 238, 238);
+}
+.read-less{
+  display: none;
+}
+
+.read-more:hover{
+  color: #000000ae;
+
+}
+
+.image-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+img{
+  border-radius: 20px;
+  max-width: 100%;
+  max-height: 100%;
+  /* margin-top: 3%; */
+  object-fit: cover;
+}
+.likes{
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+}
+.likebutton{
+  display: grid;
+  grid-template-columns: 20px 20px 1fr;
+  position: absolute;
+  right: 2rem;
+  bottom: 1rem;
+}
+#submitlike{
+  border-radius: 5px;
+  border-color: rgba(182, 145, 213, 1);
+}
+
+#postrecipeform{
+ border-color: rgba(182, 145, 213, 1);
+ border-radius: 5px;
+ border-width: 5px;
+ border-style: double;
+ background-color: rgba(182, 241, 183, 0.765);
+ width: 500px;
+ height: 230px;
+}
+#loginform{
+  border-color: rgba(182, 145, 213, 1);
+  border-radius: 5px;
+  border-width: 5px;
+  border-style: double;
+  background-color: rgba(182, 241, 183, 0.765);
+  width: 500px;
+  height: 230px;
+
+}
+
+#logoutsubmit{
+  width: 20vw;
+    background-color: rgba(182, 145, 213, 1);
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer; 
+}
+
+#logoutsubmit:hover{
+  background-color:  rgba(169, 117, 212, 1);
+  
+}
